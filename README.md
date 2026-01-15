@@ -1,39 +1,59 @@
-**Welcome to your Base44 project** 
+# Nexus Enterprise Solutions
 
-**About**
+End-to-end business solutions for modern enterprises — corporate gifting, events, workspace transformation, and apparel manufacturing delivered at scale with premium quality.
 
-View and Edit  your app on [Base44.com](http://Base44.com) 
+## Features
 
-This project contains everything you need to run your app locally.
+- **Corporate Gift Management** — Premium gifting solutions with custom branding and bulk orders
+- **Event Management** — End-to-end event orchestration from conferences to galas
+- **Interior & Exterior** — Workspace transformation and brand-aligned environments
+- **T-Shirt Manufacturing** — High-quality apparel with custom branding at scale
 
-**Edit the code in your local development environment**
+## Tech Stack
 
-Any change pushed to the repo will also be reflected in the Base44 Builder.
+- React + Vite
+- Tailwind CSS
+- Shadcn/UI Components
 
-**Prerequisites:** 
+## Getting Started
 
-1. Clone the repository using the project's Git URL 
-2. Navigate to the project directory
-3. Install dependencies: `npm install`
-4. Create an `.env.local` file and set the right environment variables
+### Prerequisites
 
+- Node.js 18+
+- npm or yarn
+
+### Installation
+
+1. Clone the repository
+
+   ```bash
+   git clone https://github.com/your-username/enterprise-sol.git
+   cd enterprise-sol
+   ```
+
+2. Install dependencies
+
+   ```bash
+   npm install
+   ```
+
+3. Create a `.env` file with your environment variables
+
+   ```
+   VITE_BASE44_APP_BASE_URL=https://enterprise-sol.base44.app/
+   ```
+
+4. Start the development server
+   ```bash
+   npm run dev
+   ```
+
+## Build
+
+```bash
+npm run build
 ```
-VITE_BASE44_APP_ID=your_app_id
-VITE_BASE44_APP_BASE_URL=your_backend_url
 
-e.g.
-VITE_BASE44_APP_ID=cbef744a8545c389ef439ea6
-VITE_BASE44_APP_BASE_URL=https://my-to-do-list-81bfaad7.base44.app
-```
+## License
 
-Run the app: `npm run dev`
-
-**Publish your changes**
-
-Open [Base44.com](http://Base44.com) and click on Publish.
-
-**Docs & Support**
-
-Documentation: [https://docs.base44.com/Integrations/Using-GitHub](https://docs.base44.com/Integrations/Using-GitHub)
-
-Support: [https://app.base44.com/support](https://app.base44.com/support)
+MIT
